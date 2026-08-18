@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#263238" />
+  <title>鞍钢外来人员安全管理</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="theme-enterprise.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="rail">
+      <div class="brand"><span class="brand-mark">A</span><div><b>鞍钢安全</b><small>外来人员管理</small></div></div>
+      <nav id="nav">
+        <button class="nav-item active" data-view="dashboard"><span class="icon">▦</span>外来人员管理</button>
+      </nav>
+      <div class="rail-foot"><span class="avatar">王</span><div><b>王建国</b><small>炼钢作业部</small></div></div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar"><div><span class="breadcrumb">外来人员管理 / <b>登记列表</b></span><div class="page-title-row"><button class="page-back" id="page-back" aria-label="返回登记列表">←</button><h1 id="page-title">外来人员管理</h1></div></div><div class="top-actions"><button class="icon-button" aria-label="通知">●</button></div></header>
+
+      <section id="dashboard" class="view active">
+        <aside class="org-panel"><div class="org-title"><span class="eyebrow">ORGANIZATION</span><h3>组织架构</h3></div><div class="org-tree"><button class="org-root active"><span>▦</span>鞍钢矿业公司</button><div class="org-children"><button class="active">齐大山铁矿</button><button>弓长岭铁矿</button><button>眼前山铁矿</button><button>东鞍山分公司</button></div></div></aside>
+        <div class="dashboard-main">
+        <div class="quick-filter"><button class="active">今日来访</button><button>昨日</button><button>近3天</button><button>近7天</button><button>自定义时间</button></div>
+        <div class="metric-grid">
+          <article><small>创建来访登记</small><strong>12</strong><span class="tag blue">今日新增</span></article>
+          <article><small>待外来单位签署</small><strong>05</strong><span class="tag warning">待处理</span></article>
+          <article><small>本月来访人数</small><strong>164</strong><span class="tag green">较上月 +12%</span></article>
+          <article class="angled"><small>已完成</small><strong>28</strong><span>本月累计</span></article>
+        </div>
+        <div class="section-head"><div><span class="eyebrow">VISITOR REGISTRATIONS</span><h2>来访登记</h2></div><div class="section-actions"><button class="btn outline" id="export-visits">导出</button><button class="btn primary" data-go="create">＋ 创建来访登记</button></div></div>
+        <div class="activity-table registration-table">
+          <div class="table-row table-head"><span>来访事项 / 外来单位</span><span>来访时间</span><span>来访人数</span><span>创建单位</span><span>创建人</span><span>创建时间</span><span>签署进度</span><span>状态</span><span>操作</span></div>
+          <div class="table-row record-row"><span><b>高炉设备检修技术交流</b><small>沈阳重工设备有限公司 · AG-WL-20260818-003</small></span><span>08.18<br>09:00—17:30</span><span>10 人</span><span>炼钢作业部设备室</span><span>王建国</span><span>08.17<br>16:42</span><span><i class="mini-progress"><em style="width:70%"></em></i><small>7 / 10 人</small></span><span><mark class="status live">待外来单位签署</mark></span><span class="row-actions"><button data-action="edit">编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" title="已产生签署记录，不可删除" disabled>删除</button></span></div>
+          <div class="table-row record-row"><span><b>能源管线现场踏勘</b><small>辽宁恒泰工程技术有限公司 · AG-WL-20260818-002</small></span><span>08.18<br>13:30—16:00</span><span>8 人</span><span>能源动力部</span><span>李海峰</span><span>08.17<br>14:18</span><span><i class="mini-progress"><em style="width:15%"></em></i><small>1 / 8 人</small></span><span><mark class="status pending">待外来单位签署</mark></span><span class="row-actions"><button data-action="edit">编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" title="已产生签署记录，不可删除" disabled>删除</button></span></div>
+          <div class="table-row record-row"><span><b>智能仓储系统方案调研</b><small>北京智造科技有限公司 · AG-WL-20260819-001</small></span><span>08.19<br>09:30—11:30</span><span>5 人</span><span>数智化部</span><span>张宇</span><span>08.18<br>09:06</span><span><i class="mini-progress"><em style="width:0%"></em></i><small>尚未发布</small></span><span><mark class="status draft">草稿</mark></span><span class="row-actions"><button data-action="edit">编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger" data-action="delete">删除</button></span></div>
+          <div class="table-row record-row"><span><b>消防设施年度检测</b><small>鞍山安泰消防技术有限公司 · AG-WL-20260816-006</small></span><span>08.16<br>08:30—15:00</span><span>6 人</span><span>安全环保部</span><span>赵海峰</span><span>08.15<br>10:25</span><span><i class="mini-progress"><em style="width:100%"></em></i><small>6 / 6 人</small></span><span><mark class="status complete">已完成</mark></span><span class="row-actions"><button disabled>编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" title="已归档，不可删除" disabled>删除</button></span></div>
+          <div class="table-row record-row"><span><b>皮带运输系统设备巡检</b><small>大连华锐重工集团有限公司 · AG-WL-20260820-004</small></span><span>08.20<br>08:00—12:00</span><span>4 人</span><span>齐大山选矿厂</span><span>孙志刚</span><span>08.18<br>11:20</span><span><i class="mini-progress"><em style="width:50%"></em></i><small>2 / 4 人</small></span><span><mark class="status live">待外来单位签署</mark></span><span class="row-actions"><button data-action="edit">编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" disabled>删除</button></span></div>
+          <div class="table-row record-row"><span><b>电气控制柜技术改造</b><small>沈阳电气自动化有限公司 · AG-WL-20260820-005</small></span><span>08.20<br>13:00—16:30</span><span>7 人</span><span>设备工程部</span><span>马会军</span><span>08.18<br>13:45</span><span><i class="mini-progress"><em style="width:0%"></em></i><small>尚未发布</small></span><span><mark class="status draft">草稿</mark></span><span class="row-actions"><button data-action="edit">编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger" data-action="delete">删除</button></span></div>
+          <div class="table-row record-row"><span><b>矿浆泵运行状态检测</b><small>河北工业泵制造有限公司 · AG-WL-20260821-002</small></span><span>08.21<br>09:00—14:00</span><span>3 人</span><span>生产技术室</span><span>李明远</span><span>08.18<br>15:10</span><span><i class="mini-progress"><em style="width:100%"></em></i><small>3 / 3 人</small></span><span><mark class="status complete">已完成</mark></span><span class="row-actions"><button disabled>编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" disabled>删除</button></span></div>
+          <div class="table-row record-row"><span><b>尾矿库在线监测系统维护</b><small>北京安控科技股份有限公司 · AG-WL-20260821-007</small></span><span>08.21<br>10:00—17:00</span><span>5 人</span><span>安全环保部</span><span>周海涛</span><span>08.18<br>16:32</span><span><i class="mini-progress"><em style="width:40%"></em></i><small>2 / 5 人</small></span><span><mark class="status pending">待外来单位签署</mark></span><span class="row-actions"><button data-action="edit">编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" disabled>删除</button></span></div>
+          <div class="table-row record-row"><span><b>除尘系统性能评估</b><small>辽宁清新环境工程有限公司 · AG-WL-20260822-001</small></span><span>08.22<br>08:30—16:00</span><span>8 人</span><span>能源环保室</span><span>高俊峰</span><span>08.18<br>17:05</span><span><i class="mini-progress"><em style="width:75%"></em></i><small>6 / 8 人</small></span><span><mark class="status live">待外来单位签署</mark></span><span class="row-actions"><button data-action="edit">编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" disabled>删除</button></span></div>
+          <div class="table-row record-row"><span><b>高压配电室预防性试验</b><small>鞍山电力工程有限公司 · AG-WL-20260822-003</small></span><span>08.22<br>09:00—18:00</span><span>6 人</span><span>动力保障部</span><span>王立军</span><span>08.18<br>17:40</span><span><i class="mini-progress"><em style="width:100%"></em></i><small>6 / 6 人</small></span><span><mark class="status complete">已完成</mark></span><span class="row-actions"><button disabled>编辑</button><button data-action="detail" data-go="detail">详情</button><button class="danger disabled" disabled>删除</button></span></div>
+        </div>
+        <div class="pagination"><span>共 10 条</span><label>每页 <select aria-label="每页条数"><option selected>10 条</option><option>20 条</option><option>50 条</option></select></label><button disabled aria-label="上一页">‹</button><button class="active">1</button><button disabled aria-label="下一页">›</button></div>
+        </div>
+      </section>
+
+      <section id="create" class="view">
+        <div class="stepper"><span class="on"><i>1</i>来访信息</span><b></b><span><i>2</i>安全告知</span><b></b><span><i>3</i>人员与签署</span><b></b><span><i>4</i>确认发布</span></div>
+        <form id="activity-form" class="form-layout">
+          <div class="form-main">
+            <div class="form-section"><div class="section-number">01</div><div class="form-content"><h2>来访登记信息</h2><p>对应《外来人员安全确认卡》基础信息。</p><div class="fields two"><label>外来人员单位<input name="company" required value="沈阳重工设备有限公司" /></label><label>外来人员来访事项<input name="matter" required value="高炉设备检修技术交流" /></label><label>开始时间<input name="start" type="datetime-local" value="2026-08-18T09:00" /></label><label>结束时间<input name="end" type="datetime-local" value="2026-08-18T17:30" /></label><label>外来人员数量<input name="count" type="number" min="1" value="10" /></label><label>接待单位（部门）<input name="department" value="炼钢作业部设备室" /></label></div></div></div>
+            <div class="form-section"><div class="section-number">02</div><div class="form-content"><h2>安全信息</h2><p>将自动回显至每位访客的风险告知卡。</p><div class="fields"><label>安全监护职责（双方）<textarea name="duty">接待单位负责入厂引导、现场监护和应急联络；外来单位负责人负责人员清点、行为约束及安全要求传达。</textarea></label><label>进入现场的安全路线<textarea name="route">北门访客中心 → 2号安全通道 → 炼钢主厂房东门 → 高炉设备区</textarea></label><label>本区域安全风险 / 沿途风险点及安全提示<textarea name="risk">车辆交叉通行、起重吊装、高温辐射、煤气区域。请沿黄色安全通道行走，听从现场监护人员指挥。</textarea></label><label>禁止行为清单<textarea name="forbidden">禁止脱离指定路线；禁止触碰设备阀门；禁止在煤气区域使用明火；未经许可禁止拍照。</textarea></label></div></div></div>
+            <div class="form-section"><div class="section-number">03</div><div class="form-content"><h2>接待单位现场安全负责人</h2><p>现场安全负责人需填写本人信息并手写签名；如有多人，可逐一添加。全部签署完成后系统自动生成二维码。</p><div class="signer-list" id="site-signer-list"><article class="signer-card site-signer"><div class="signer-head"><b>现场安全负责人 1</b><span class="tag warning">必须签署</span></div><div class="signer-fields"><label>姓名<input class="signer-name" value="赵海峰" required /></label><label>联系电话<input class="signer-phone" value="13800006821" inputmode="tel" required /></label></div><label class="signature-title">本人手写签名</label><div class="signature-pad compact"><canvas class="sign-canvas"></canvas><span>请在此处手写签名</span></div></article></div><button type="button" class="btn outline add-signer" id="add-site-signer">＋ 添加现场安全负责人</button><div class="flow-note"><b>二维码生成条件</b><span>接待单位所有现场安全负责人均完成姓名、联系电话填写和本人手写签名。</span></div></div></div>
+          </div>
+          <aside class="form-aside"><span class="eyebrow">ATTACHMENT 7</span><h3>填写完整度</h3><div class="completion"><strong>92%</strong><i><em style="width:92%"></em></i></div><ul><li class="done">基础来访信息</li><li class="done">安全路线与风险</li><li>现场安全负责人签署</li><li>生成来访二维码</li></ul><button type="button" class="btn outline" id="save-draft">保存草稿</button><button type="submit" class="btn primary wide">完成签署并生成二维码</button></aside>
+        </form>
+      </section>
+
+      <section id="detail" class="view">
+        <div class="detail-banner"><div><span class="status live">待外来单位签署</span><h2>高炉设备检修技术交流</h2><p>20260818-003 · 沈阳重工设备有限公司</p></div><div class="banner-actions"><button class="btn outline light" id="show-visitor">访客 H5 演示</button><button class="btn light" id="show-qr">展示二维码</button></div></div>
+        <div class="process-track four-step"><div class="complete"><i>✓</i><b>创建来访登记</b><small>现场安全负责人 2 人已签</small></div><span></span><div class="complete"><i>✓</i><b>外来人员确认卡</b><small>刘志强 · 08:58</small></div><span></span><div class="current"><i>3</i><b>外来人员风险告知卡</b><small>7 / 10 人</small></div><span></span><div><i>4</i><b>已完成</b><small>待全部人员签署</small></div></div>
+        <div class="detail-grid"><article class="panel info-panel"><div class="panel-head"><h3>安全确认卡</h3><div class="panel-actions"><span class="text-button static-text">预览 PDF</span><button class="text-button" id="download-confirm-card">下载</button></div></div><dl><div><dt>来访时间</dt><dd>2026年8月18日 09:00—17:30</dd></div><div><dt>接待单位</dt><dd>炼钢作业部设备室</dd></div><div class="wide"><dt>进入现场的安全路线</dt><dd>北门访客中心 → 2号安全通道 → 炼钢主厂房东门 → 高炉设备区</dd></div><div class="wide risk"><dt>本区域安全风险</dt><dd>车辆交叉通行、起重吊装、高温辐射、煤气区域。沿黄色安全通道行走。</dd></div></dl></article><article class="panel progress-panel"><span class="eyebrow">SIGNING PROGRESS</span><div class="ring"><strong>70<small>%</small></strong></div><h3>7 / 10 人已完成</h3><p>二维码有效至今日 17:30</p><button class="btn primary wide" id="show-qr-2">查看登记二维码</button></article></div>
+        <div class="section-head"><div><span class="eyebrow">VISITOR RECORDS</span><h2>外来人员签署明细</h2></div><div class="detail-list-actions"><button class="btn outline" id="batch-download">批量下载</button><div class="filter"><button class="active">全部 10</button><button>已完成 7</button><button>待签署 3</button></div></div></div>
+        <div class="people-grid" id="people-grid"></div>
+      </section>
+
+      <section id="archive" class="view"><div class="empty-state"><span class="archive-icon">▤</span><h2>电子档案中心</h2><p>来访结束后，附件7、附件8、签署记录与人员清单将在此统一保存一年。</p><button class="btn primary" data-go="detail">查看示例归档</button></div></section>
+    </main>
+  </div>
+
+  <div id="modal" class="modal" aria-hidden="true"><div class="modal-backdrop"></div><div class="modal-card"><button class="modal-close" aria-label="关闭">×</button><div id="modal-body"></div></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
